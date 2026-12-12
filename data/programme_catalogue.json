@@ -1,0 +1,880 @@
+{
+  "academic_session": "2026-27",
+  "catalogue_status": "Proposed catalogue based on official GGSIPU sources; verify current seat availability before relying on admissions status.",
+  "alias_policy": "Aliases support search and normalization. They are not separate dropdown options.",
+  "selectable_programmes": [
+    {
+      "canonical_name": "Bachelor of Technology",
+      "aliases": ["B.Tech.", "B.Tech", "BTech", "B Tech"],
+      "level": "UG",
+      "specialisations": [],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Technology (Biotechnology)",
+      "aliases": ["B.Tech. Biotechnology", "B.Tech Biotech", "BTech Biotechnology"],
+      "level": "UG",
+      "specialisations": ["Biotechnology"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Architecture",
+      "aliases": ["B.Arch", "B. Arch", "B Arch"],
+      "level": "UG",
+      "specialisations": [],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Medicine and Bachelor of Surgery",
+      "aliases": ["MBBS"],
+      "level": "UG",
+      "specialisations": [],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Dental Surgery",
+      "aliases": ["BDS"],
+      "level": "UG",
+      "specialisations": [],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Computer Applications",
+      "aliases": ["BCA"],
+      "level": "UG",
+      "specialisations": [],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Science (Honours) Nursing",
+      "aliases": ["B.Sc. (Hons.) Nursing", "BSc Nursing", "B.Sc Nursing"],
+      "level": "UG",
+      "specialisations": [],
+      "verification_status": "confirmed_2026_27",
+      "notes": "The brochure states an eligibility restriction for unmarried female candidates.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Science (Yoga)",
+      "aliases": ["B.Sc. Yoga", "B.Sc. (Yoga)"],
+      "level": "UG",
+      "specialisations": ["Yoga"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Physiotherapy",
+      "aliases": ["BPT", "B.PT"],
+      "level": "UG",
+      "specialisations": [],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Occupational Therapy",
+      "aliases": ["BOT", "B.OT"],
+      "level": "UG",
+      "specialisations": [],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Integrated Bachelor of Arts–Bachelor of Laws (Honours)",
+      "aliases": ["Integrated BA LL.B. (Hons.)", "BA-LL.B.", "BA LLB", "BA LL.B"],
+      "level": "integrated",
+      "specialisations": ["Honours", "Non-honours option listed"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Integrated Bachelor of Business Administration–Bachelor of Laws (Honours)",
+      "aliases": ["Integrated BBA LL.B. (Hons.)", "BBA-LL.B.", "BBA LLB", "BBA LL.B"],
+      "level": "integrated",
+      "specialisations": ["Honours", "Non-honours option listed"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Education",
+      "aliases": ["B.Ed.", "BEd", "B Ed"],
+      "level": "UG",
+      "specialisations": [],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor in Prosthetic and Orthotics",
+      "aliases": ["BPO", "B.PO"],
+      "level": "UG",
+      "specialisations": [],
+      "verification_status": "confirmed_2026_27_name_as_published",
+      "notes": "Canonical wording follows the GGSIPU notice; retain the published name pending any formal nomenclature correction.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026management.php"
+    },
+    {
+      "canonical_name": "Bachelor of Audiology and Speech-Language Pathology",
+      "aliases": ["BASLP"],
+      "level": "UG",
+      "specialisations": [],
+      "verification_status": "confirmed_2026_27_acronym_expansion_to_confirm",
+      "notes": "BASLP is official in the grouped programme listing; the expanded title remains to be confirmed against formal nomenclature.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Science in Medical Laboratory Technology",
+      "aliases": ["B.Sc. MLT", "BSC MLT", "BMLS"],
+      "level": "UG",
+      "specialisations": ["Medical Laboratory Technology"],
+      "verification_status": "confirmed_2026_27_canonical_name_cautious",
+      "notes": "B.Sc. MLT is the brochure form. BMLS is retained only as a searchable alias; it is not a separate programme record and its expansion is not asserted.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Business Administration",
+      "aliases": ["BBA"],
+      "level": "UG",
+      "specialisations": [],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Arts (Journalism and Mass Communication)",
+      "aliases": ["BA (JMC)", "BAJMC", "BJMC"],
+      "level": "UG",
+      "specialisations": ["Journalism and Mass Communication"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Hotel Management and Catering Technology",
+      "aliases": ["BHMCT", "BHM & CT"],
+      "level": "UG",
+      "specialisations": [],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Pharmacy",
+      "aliases": ["B.Pharm.", "BPharm", "B Pharma"],
+      "level": "UG",
+      "specialisations": [],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Science (Medical Imaging Technology)",
+      "aliases": ["B.Sc. MIT", "BSc MIT"],
+      "level": "UG",
+      "specialisations": ["Medical Imaging Technology"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Science (Environmental Science)",
+      "aliases": ["B.Sc. Environmental Science", "B.Sc. (ES)"],
+      "level": "UG",
+      "specialisations": ["Environmental Science"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Science (Packaging Technology)",
+      "aliases": ["B.Sc. Packaging Technology", "BS (Packaging Technology)"],
+      "level": "UG",
+      "specialisations": ["Packaging Technology"],
+      "verification_status": "confirmed_2026_27_name_as_published",
+      "notes": "The brochure prints the abbreviation as BS; this catalogue does not normalize it to B.Sc.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Science–Master of Science Dual Degree",
+      "aliases": ["B.Sc.–M.Sc. Dual Degree", "BSc MSc Dual Degree", "B.Sc. M.Sc. (PCM)"],
+      "level": "integrated",
+      "specialisations": ["Physics", "Chemistry", "Mathematics"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Management Studies",
+      "aliases": ["BMS"],
+      "level": "UG",
+      "specialisations": [],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Commerce (Honours)",
+      "aliases": ["B.Com. (Hons.)", "B.Com (H)", "B.Com Hons", "BCom Honours"],
+      "level": "UG",
+      "specialisations": ["Honours"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Ayurveda, Medicine and Surgery",
+      "aliases": ["BAMS"],
+      "level": "UG",
+      "specialisations": [],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Homeopathy Medicine and Surgery",
+      "aliases": ["BHMS"],
+      "level": "UG",
+      "specialisations": [],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Science (Medical Technology, Radiotherapy)",
+      "aliases": ["B.Sc. Medical Technology (Radiotherapy)"],
+      "level": "UG",
+      "specialisations": ["Radiotherapy"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Education (Special Education)",
+      "aliases": ["B.Ed. (SE)", "B.Ed Special Education"],
+      "level": "UG",
+      "specialisations": ["Special Education"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Arts–Bachelor of Education (Secondary), Integrated",
+      "aliases": ["B.A. B.Ed. (Secondary)", "ITEP"],
+      "level": "integrated",
+      "specialisations": ["Secondary Education"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Arts (English) (Honours / Honours with Research)",
+      "aliases": ["B.A. English (Hons.)", "B.A. English (Hons. with Research)"],
+      "level": "UG",
+      "specialisations": ["English", "Honours", "Honours with Research"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Arts (Economics) (Honours / Honours with Research)",
+      "aliases": ["B.A. Economics (Hons.)", "B.A. Economics (Hons. with Research)"],
+      "level": "UG",
+      "specialisations": ["Economics", "Honours", "Honours with Research"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Laws (Three Years)",
+      "aliases": ["LL.B.", "LLB", "Three-Year LLB"],
+      "level": "UG",
+      "specialisations": [],
+      "verification_status": "confirmed_2026_27",
+      "notes": "Separate from the integrated BA-LLB and BBA-LLB programmes.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Arts (Liberal Arts)",
+      "aliases": ["BA Liberal Arts", "B.A. Liberal Arts"],
+      "level": "UG",
+      "specialisations": ["History", "Sociology", "Political Science", "Psychology"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Design",
+      "aliases": ["B.Design", "B.Des", "B Design"],
+      "level": "UG",
+      "specialisations": ["Industrial Design", "Interior Design", "Interaction Design"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Diploma in Pharmacy",
+      "aliases": ["D.Pharm.", "DPharm", "D Pharm"],
+      "level": "diploma",
+      "specialisations": [],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Master of Business Administration",
+      "aliases": ["MBA", "M.B.A."],
+      "level": "PG",
+      "specialisations": [],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Computer Applications",
+      "aliases": ["MCA", "MCA (SE)", "Master of Computer Applications (Software Engineering)"],
+      "level": "PG",
+      "specialisations": ["Software Engineering (separately named MCA variant)"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Arts (Mass Communication)",
+      "aliases": ["M.A. Mass Communication", "MA Mass Communication"],
+      "level": "PG",
+      "specialisations": ["Weekend mode is separately listed"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Physiotherapy",
+      "aliases": ["MPT", "M. Physiotherapy"],
+      "level": "PG",
+      "specialisations": [],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Occupational Therapy (Neurology)",
+      "aliases": ["MOT (Neurology)", "M.OT Neurology"],
+      "level": "PG",
+      "specialisations": ["Neurology"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Prosthetics and Orthotics",
+      "aliases": ["MPO"],
+      "level": "PG",
+      "specialisations": [],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Science (Environment Management)",
+      "aliases": ["M.Sc. (EM)", "MSc Environment Management"],
+      "level": "PG",
+      "specialisations": ["Environment Management"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Law",
+      "aliases": ["LL.M.", "LLM", "Master of Laws"],
+      "level": "PG",
+      "specialisations": ["Alternative Dispute Resolution", "Criminal Justice System"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Arts (English)",
+      "aliases": ["M.A. English", "MA English"],
+      "level": "PG",
+      "specialisations": ["English"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Nurse Practitioner in Critical Care",
+      "aliases": ["Nurse Practitioner Critical Care", "NPCC"],
+      "level": "PG",
+      "specialisations": ["Critical Care"],
+      "verification_status": "confirmed_2026_27_name_as_published",
+      "notes": "Preserve the official programme name; do not imply it is a conventional master's degree.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Education",
+      "aliases": ["M.Ed.", "MEd"],
+      "level": "PG",
+      "specialisations": [],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Doctor of Medicine",
+      "aliases": ["D.M.", "DM"],
+      "level": "PG",
+      "specialisations": ["Cardiac Anaesthesia", "Cardiology", "Neonatology", "Nephrology", "Neurology", "Pulmonary Medicine"],
+      "verification_status": "confirmed_2026_27_degree_family_speciality_seat_check_required",
+      "notes": "Keep DM distinct from M.Ch.; show a specialty only when its current admission/seat listing is verified.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Chirurgiae",
+      "aliases": ["M.Ch.", "MCh"],
+      "level": "PG",
+      "specialisations": [],
+      "verification_status": "confirmed_2026_27_degree_family_speciality_seat_check_required",
+      "notes": "Separate from DM; use only specialty names confirmed in current admission/seat information.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Technology (Computer Science and Engineering)",
+      "aliases": ["M.Tech. CSE", "M.Tech CS", "MTech CSE"],
+      "level": "PG",
+      "specialisations": ["Computer Science and Engineering"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Technology (Information Technology)",
+      "aliases": ["M.Tech. IT", "MTech IT"],
+      "level": "PG",
+      "specialisations": ["Information Technology"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Technology (Electronics and Communication Engineering)",
+      "aliases": ["M.Tech. ECE", "M.Tech EC", "MTech ECE"],
+      "level": "PG",
+      "specialisations": ["Electronics and Communication Engineering"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Technology (VLSI Design)",
+      "aliases": ["M.Tech. VLSI", "MTech VLSI"],
+      "level": "PG",
+      "specialisations": ["VLSI Design"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Technology (Artificial Intelligence and Data Science)",
+      "aliases": ["M.Tech. AI & DS", "M.Tech AI-DS", "MTech AI and Data Science"],
+      "level": "PG",
+      "specialisations": ["Artificial Intelligence", "Data Science"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Technology (Food Processing Technology)",
+      "aliases": ["M.Tech. FPT", "MTech Food Processing"],
+      "level": "PG",
+      "specialisations": ["Food Processing Technology"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Technology (Biotechnology)",
+      "aliases": ["M.Tech. Biotech", "MTech Biotechnology"],
+      "level": "PG",
+      "specialisations": ["Biotechnology"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Technology (Industrial Biotechnology)",
+      "aliases": ["M.Tech. Industrial Biotech", "MTech Industrial Biotechnology"],
+      "level": "PG",
+      "specialisations": ["Industrial Biotechnology"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Technology (Chemical Engineering)",
+      "aliases": ["M.Tech. Chemical Engg.", "MTech Chemical Engineering"],
+      "level": "PG",
+      "specialisations": ["Chemical Engineering"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Executive Master of Business Administration",
+      "aliases": ["MBA Executive", "Executive Programme: MBA", "MBA Weekend"],
+      "level": "PG",
+      "specialisations": ["Marketing", "Human Resource", "Finance", "International Business", "Information Technology", "Operations", "Healthcare", "Real Estate", "Banking", "Insurance", "Consultancy"],
+      "verification_status": "confirmed_2026_27",
+      "notes": "Weekend programme; functional and sectoral specialisations are grouped here as published.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Technology (Robotics and Artificial Intelligence)",
+      "aliases": ["M.Tech. R&AI", "M.Tech Robotics & AI", "MTech Robotics and AI"],
+      "level": "PG",
+      "specialisations": ["Robotics", "Artificial Intelligence"],
+      "verification_status": "confirmed_2026_27_new_programme",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Arts (Economics)",
+      "aliases": ["M.A. Economics", "MA Economics"],
+      "level": "PG",
+      "specialisations": ["Economics"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "MBA Lateral Entry (Fire and Industrial Safety)",
+      "aliases": ["MBA LE (FIS)", "MBA Lateral Entry Fire and Industrial Safety"],
+      "level": "PG",
+      "specialisations": ["Fire and Industrial Safety", "Weekend"],
+      "verification_status": "confirmed_2026_27",
+      "notes": "Distinct from the MBA and PG Diploma in Fire and Industrial Safety.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Postgraduate Diploma in Fire and Industrial Safety",
+      "aliases": ["PG Diploma (FIS)", "PGDFIS"],
+      "level": "diploma",
+      "specialisations": ["Fire and Industrial Safety"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Advanced Diploma in Child Guidance and Counselling",
+      "aliases": ["Advance Diploma in Child Guidance and Counselling", "AD-CGC"],
+      "level": "diploma",
+      "specialisations": ["Child Guidance", "Counselling"],
+      "verification_status": "confirmed_2026_27_name_as_published",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Postgraduate Diploma in Yoga Therapy for Medical and Paramedical Graduates",
+      "aliases": ["PG Diploma Yoga Therapy"],
+      "level": "diploma",
+      "specialisations": ["Yoga Therapy"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Science (Applied Geoinformatics)",
+      "aliases": ["M.Sc. Applied Geoinformatics", "MSc Applied Geoinformatics"],
+      "level": "PG",
+      "specialisations": ["Applied Geoinformatics"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Arts in Mass Communication (Weekend)",
+      "aliases": ["M.A. Mass Communication Weekend", "MA Mass Communication (Weekend)"],
+      "level": "PG",
+      "specialisations": ["Mass Communication", "Weekend"],
+      "verification_status": "confirmed_2026_27",
+      "notes": "Distinct mode-specific entry from the non-weekend programme.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Business Administration (Fire and Industrial Safety)",
+      "aliases": ["MBA (FIS)", "MBA Fire and Industrial Safety"],
+      "level": "PG",
+      "specialisations": ["Fire and Industrial Safety", "Weekend"],
+      "verification_status": "confirmed_2026_27",
+      "notes": "Distinct from MBA Lateral Entry and the PG Diploma in Fire and Industrial Safety.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Business Administration (Disaster Management)",
+      "aliases": ["MBA (DM)", "MBADM", "MBA Disaster Management"],
+      "level": "PG",
+      "specialisations": ["Disaster Management", "Weekend"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Science (Yoga)",
+      "aliases": ["M.Sc. Yoga", "MSc Yoga"],
+      "level": "PG",
+      "specialisations": ["Yoga"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Post Basic Bachelor of Science in Nursing",
+      "aliases": ["Post Basic B.Sc. Nursing", "PB B.Sc. Nursing"],
+      "level": "PG",
+      "specialisations": ["Post-basic nursing"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Pharmacy",
+      "aliases": ["M.Pharm.", "MPharm"],
+      "level": "PG",
+      "specialisations": [],
+      "verification_status": "confirmed_2026_27_specialisation_unspecified",
+      "notes": "Degree is listed; specialisations require a current 2026–27 confirmation before adding separate options.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Postgraduate Ayurveda Courses",
+      "aliases": ["PGAC", "Post Graduate Ayurveda Courses"],
+      "level": "PG",
+      "specialisations": [],
+      "verification_status": "confirmed_2026_27_course_family",
+      "notes": "Official course-family label; do not infer or substitute an award title such as MD/MS.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Science (Nursing)",
+      "aliases": ["M.Sc. Nursing", "MSc Nursing"],
+      "level": "PG",
+      "specialisations": ["Nursing"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Architecture (Urban Design)",
+      "aliases": ["M.Arch. (Urban Design)", "M.Arch. UD"],
+      "level": "PG",
+      "specialisations": ["Urban Design"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Planning (Urban and Regional Planning)",
+      "aliases": ["M.Plan. (URP)", "MPlan Urban and Regional Planning"],
+      "level": "PG",
+      "specialisations": ["Urban and Regional Planning"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Science (Medicinal Chemistry and Drug Design)",
+      "aliases": ["M.Sc. Medicinal Chemistry & Drug Design"],
+      "level": "PG",
+      "specialisations": ["Medicinal Chemistry", "Drug Design"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Science (Bioinformatics)",
+      "aliases": ["M.Sc. Bioinformatics", "MSc Bioinformatics"],
+      "level": "PG",
+      "specialisations": ["Bioinformatics"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Public Health (Field Epidemiology)",
+      "aliases": ["MPH (FE)", "MPH Field Epidemiology"],
+      "level": "PG",
+      "specialisations": ["Field Epidemiology"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Science (Molecular Diagnostics)",
+      "aliases": ["M.Sc. Molecular Diagnostics", "MSc Molecular Diagnostics"],
+      "level": "PG",
+      "specialisations": ["Molecular Diagnostics"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Science (Microbiology)",
+      "aliases": ["M.Sc. Microbiology", "MSc Microbiology"],
+      "level": "PG",
+      "specialisations": ["Microbiology"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Postgraduate Diploma in Bioinformatics",
+      "aliases": ["PG Diploma Bioinformatics", "PGD Bioinformatics"],
+      "level": "diploma",
+      "specialisations": ["Bioinformatics"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Science (Packaging Technology)",
+      "aliases": ["MS (Packaging Technology)"],
+      "level": "PG",
+      "specialisations": ["Packaging Technology"],
+      "verification_status": "confirmed_2026_27_name_as_published",
+      "notes": "The brochure abbreviation is MS; it is not normalized to M.Sc.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Design",
+      "aliases": ["M.Design", "M.Des", "M Design", "MDES"],
+      "level": "PG",
+      "specialisations": [],
+      "verification_status": "confirmed_2026_27",
+      "notes": "Do not inherit B.Design specialisations unless a current M.Design source assigns them.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Education (Special Education)",
+      "aliases": ["M.Ed. (Special Education)", "MEd Special Education"],
+      "level": "PG",
+      "specialisations": ["Special Education"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Doctor of Medicine (Unani)",
+      "aliases": ["MD (Unani)", "MD Unani"],
+      "level": "PG",
+      "specialisations": ["Unani"],
+      "verification_status": "confirmed_2026_27",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Postgraduate Homeopathy",
+      "aliases": ["PGHC", "PG Homeopathy", "Post Graduate Homeopathy Courses"],
+      "level": "PG",
+      "specialisations": [],
+      "verification_status": "confirmed_2026_27_course_family",
+      "notes": "Official course-family label; do not infer or substitute an award title.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Doctor of Philosophy",
+      "aliases": ["Ph.D.", "PhD", "Ph. D."],
+      "level": "doctoral",
+      "specialisations": ["Information Technology", "Computer Science and Engineering", "Computer Applications", "Electronics and Communication Engineering", "Artificial Intelligence–Data Science", "Artificial Intelligence–Machine Learning", "Industrial Internet of Things", "Automation and Robotics", "Mechanical and Automation Engineering", "Management", "Chemical Technology", "Biotechnology", "Environmental Science", "Medical Sciences", "Mathematics", "Chemistry", "Physics", "English", "Economics", "Law and Legal Studies", "Mass Communication", "Architecture and Planning", "History", "Disaster Management", "Design", "Pharmaceutical Chemistry"],
+      "verification_status": "confirmed_2026_27_disciplines_listed",
+      "notes": "Disciplines are searchable specialisations under one doctoral programme, not separate degree awards.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126phd.pdf"
+    }
+  ],
+  "pending_verification": [
+    {
+      "canonical_name": "Five-Year Integrated Bachelor of Business Administration–Master of Business Administration",
+      "aliases": ["Integrated BBA-MBA", "5-year BBA MBA"],
+      "level": "integrated",
+      "specialisations": [],
+      "verification_status": "conditional_title_and_2026_27_availability_to_confirm",
+      "notes": "The UG brochure groups this under BBA and allied programmes; confirm exact title and offering before making selectable.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Physiotherapy (University School of Studies)",
+      "aliases": ["BPT USS"],
+      "level": "UG",
+      "specialisations": [],
+      "verification_status": "subject_to_statutory_approval",
+      "notes": "Brochure labels this a new programme likely to be offered, subject to statutory-body approval. Existing BPT remains a confirmed separate entry.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Technology (Industrial Chemistry)",
+      "aliases": ["B.Tech Industrial Chemistry", "BTech Industrial Chemistry"],
+      "level": "UG",
+      "specialisations": ["Industrial Chemistry"],
+      "verification_status": "subject_to_statutory_approval",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Science (Clinical Psychology)",
+      "aliases": ["B.Sc. Clinical Psychology", "BSc Clinical Psychology"],
+      "level": "UG",
+      "specialisations": ["Clinical Psychology"],
+      "verification_status": "subject_to_statutory_approval",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Technology (Computer Science and Engineering—Artificial Intelligence and Data Science)",
+      "aliases": ["B.Tech. CSE (AI & DS)", "B.Tech AI-DS", "BTech CSE AI DS"],
+      "level": "UG",
+      "specialisations": ["Computer Science and Engineering", "Artificial Intelligence", "Data Science"],
+      "verification_status": "subject_to_statutory_approval",
+      "notes": "Do not collapse into the existing general B.Tech entry until officially approved as a selectable programme/specialisation.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Technology (Computer Science and Business Systems)",
+      "aliases": ["B.Tech. CSBS", "BTech CSBS"],
+      "level": "UG",
+      "specialisations": ["Computer Science and Business Systems"],
+      "verification_status": "subject_to_statutory_approval",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Arts–Bachelor of Education (Special and Inclusive Education), Integrated",
+      "aliases": ["BA B.Ed Special & Inclusive Education", "ITEP Special and Inclusive Education"],
+      "level": "integrated",
+      "specialisations": ["Special and Inclusive Education", "ASD", "HI", "ID", "LD", "MD", "VI"],
+      "verification_status": "subject_to_statutory_approval",
+      "notes": "The brochure lists this among programmes likely to be offered subject to statutory approval; the special-needs abbreviations are retained as printed.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Bachelor of Prosthetics and Orthotics",
+      "aliases": ["BPO alternate expansion"],
+      "level": "UG",
+      "specialisations": [],
+      "verification_status": "official_expansion_not_confirmed",
+      "notes": "Do not create this as a second BPO entry. The selectable programme uses the official wording found in GGSIPU notices: Bachelor in Prosthetic and Orthotics.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026management.php"
+    },
+    {
+      "canonical_name": "Bachelor of Medical Laboratory Science",
+      "aliases": ["BMLS expansion"],
+      "level": "UG",
+      "specialisations": [],
+      "verification_status": "official_expansion_not_confirmed",
+      "notes": "BMLS is only an alias on the selectable B.Sc. MLT record; this expansion is not a separate verified programme.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf"
+    },
+    {
+      "canonical_name": "Master of Technology (Industrial Chemistry)",
+      "aliases": ["M.Tech Industrial Chemistry"],
+      "level": "PG",
+      "specialisations": ["Industrial Chemistry"],
+      "verification_status": "notice_candidate_not_verified_in_2026_27_pg_programme_list",
+      "notes": "The 2026–27 PG catalogue did not establish this candidate as a current selectable entry.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Architecture (General)",
+      "aliases": ["M.Arch", "MArch"],
+      "level": "PG",
+      "specialisations": [],
+      "verification_status": "only_urban_design_variant_confirmed",
+      "notes": "Use the confirmed M.Arch. (Urban Design) entry rather than an unqualified generic degree option.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Science (General)",
+      "aliases": ["M.Sc.", "MSc"],
+      "level": "PG",
+      "specialisations": [],
+      "verification_status": "generic_entry_not_confirmed",
+      "notes": "Use the separately confirmed named M.Sc. programmes instead of a generic selector item.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Commerce",
+      "aliases": ["M.Com", "MCom"],
+      "level": "PG",
+      "specialisations": [],
+      "verification_status": "not_confirmed_in_2026_27_brochure",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Master of Physiotherapy (unspecialised candidate form)",
+      "aliases": ["M.PT"],
+      "level": "PG",
+      "specialisations": [],
+      "verification_status": "canonical_abbreviation_only_mpt_confirmed",
+      "notes": "Do not add a separate M.PT variant; use the selectable Master of Physiotherapy record and MPT alias.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Postgraduate Diploma in Fire and Life Safety Audit",
+      "aliases": ["PGDF&LSA", "PGDFLSA", "PG Diploma Fire & Life Audit"],
+      "level": "diploma",
+      "specialisations": ["Fire and Life Safety Audit"],
+      "verification_status": "notice_only_not_confirmed_for_2026_27",
+      "notes": "Keep distinct from the confirmed PG Diploma in Fire and Industrial Safety.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    },
+    {
+      "canonical_name": "Postgraduate Medical Course (individual award/speciality unspecified)",
+      "aliases": ["PG Medical", "PGMC"],
+      "level": "PG",
+      "specialisations": [],
+      "verification_status": "umbrella_only_individual_awards_require_seat_source",
+      "notes": "Do not make this generic umbrella a selectable degree. Use verified MD/MS/DM/M.Ch. award and specialty entries instead.",
+      "source_url": "https://www.ipu.ac.in/adm2026/adm2026br/br280126pg.pdf"
+    }
+  ]
+}
