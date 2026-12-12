@@ -49,6 +49,14 @@ class DailyUpdateTests(unittest.TestCase):
         self.assertIn("New-ScheduledTaskTrigger -Daily", script)
         self.assertIn('"-m daily_update"', script)
 
+    def test_daily_update_creates_ignored_data_directory_in_fresh_checkout(self):
+        checkout = self.root / "fresh-checkout"
+        scraper = lambda since: ScrapeResult([], [], 1)
+        with patch.object(daily_update, "ROOT", checkout):
+            result = daily_update.run_daily_update(db_path=self.db, log_path=self.log, scraper=scraper)
+        self.assertTrue(result["ok"])
+        self.assertTrue((checkout / "data").is_dir())
+
     def test_pdf_download_failure_is_logged_and_new_record_is_retained(self):
         notice = Notice("PDF retry notice", "12-12-2026", "https://www.ipu.ac.in/fails.pdf",
                         "https://www.ipu.ac.in/notices.php", "Notices/Circulars")

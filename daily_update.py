@@ -59,6 +59,9 @@ def run_daily_update(*, db_path: Path = notice_store.DEFAULT_DB,
             postgres_storage.initialize_database()
             importer = postgres_storage.import_csv
             classifier = postgres_storage.classify_notices
+        # The data directory is ignored by Git and may not exist in a fresh
+        # checkout (including an offline CI run).
+        (ROOT / "data").mkdir(parents=True, exist_ok=True)
         with tempfile.TemporaryDirectory(prefix="notice-update-", dir=ROOT / "data") as temp_dir:
             csv_path = Path(temp_dir) / "new_notices.csv"
             with csv_path.open("w", encoding="utf-8-sig", newline="") as handle:
