@@ -44,6 +44,28 @@ class DailyUpdateTests(unittest.TestCase):
         with notice_store.database(self.db) as db:
             self.assertEqual(db.execute("SELECT original_title FROM notices").fetchone()[0], "Existing")
 
+    def test_classification_failure_keeps_import_summary_and_logs_stage_and_traceback(self):
+        notice = Notice("Imported before classification error", "12-12-2026", "https://www.ipu.ac.in/partial.pdf",
+                        "https://www.ipu.ac.in/notices.php", "Notices/Circulars")
+        scraper = lambda since: ScrapeResult([notice], [], 1)
+        processed = notice_store.pdf_processor.ProcessingResult(notice.pdf_url, "text", "digital_text", 1, "success")
+        with patch.object(notice_store.pdf_processor, "process_pdfs", return_value=[processed]), \
+             patch.object(notice_store, "classify_notices", side_effect=RuntimeError("classifier unavailable")):
+            result = daily_update.run_daily_update(db_path=self.db, log_path=self.log, scraper=scraper)
+        self.assertFalse(result["ok"])
+        self.assertEqual(result["import"]["imported"], 1)
+        log = self.log.read_text(encoding="utf-8")
+        self.assertIn("FAIL classification raised RuntimeError: classifier unavailable", log)
+        self.assertIn("traceback frames:", log)
+
+    def test_importer_summary_without_failed_counter_is_tolerated(self):
+        scraper = lambda since: ScrapeResult([], [], 1)
+        summary = {"imported": 0, "already_existed": 0}
+        with patch.object(notice_store, "import_csv", return_value=summary):
+            result = daily_update.run_daily_update(db_path=self.db, log_path=self.log, scraper=scraper)
+        self.assertTrue(result["ok"])
+        self.assertIs(result["import"], summary)
+
     def test_task_setup_script_schedules_the_standalone_python_module_daily(self):
         script = (Path(__file__).parent / "setup_daily_update_task.ps1").read_text(encoding="utf-8")
         self.assertIn("New-ScheduledTaskTrigger -Daily", script)

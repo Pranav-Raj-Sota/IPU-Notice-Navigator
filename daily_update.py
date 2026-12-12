@@ -5,6 +5,7 @@ import argparse
 import csv
 import io
 import tempfile
+import traceback
 from contextlib import redirect_stdout
 from dataclasses import asdict
 from datetime import date, timedelta
@@ -49,6 +50,9 @@ def run_daily_update(*, db_path: Path = notice_store.DEFAULT_DB,
         _write_log(message, log_path)
         return {"ok": False, "scraped": 0, "import": {}, "classification": {}, "errors": result.errors}
 
+    imported: dict = {}
+    import_output = io.StringIO()
+    stage = "storage initialization"
     try:
         if backend == "sqlite":
             notice_store.initialize_database(Path(db_path))
@@ -69,14 +73,18 @@ def run_daily_update(*, db_path: Path = notice_store.DEFAULT_DB,
                 writer.writeheader()
                 writer.writerows(asdict(notice) for notice in result.notices)
             import_output = io.StringIO()
+            stage = "CSV import"
             with redirect_stdout(import_output):
                 imported = importer(csv_path)
+        stage = "classification"
         classified = classifier()
     except Exception as error:
         detail = ("details suppressed to protect the database credential" if backend == "postgres" else str(error))
-        message = f"FAIL import/classification raised {type(error).__name__}: {detail}; existing notice rows were retained"
+        frames = "".join(traceback.format_tb(error.__traceback__)).strip()
+        message = (f"FAIL {stage} raised {type(error).__name__}: {detail}; "
+                   f"traceback frames: {frames}; existing notice rows were retained")
         _write_log(message, log_path)
-        return {"ok": False, "scraped": len(result.notices), "import": {}, "classification": {},
+        return {"ok": False, "scraped": len(result.notices), "import": imported, "classification": {},
                 "errors": [*result.errors, detail]}
 
     for line in import_output.getvalue().splitlines():
@@ -84,10 +92,11 @@ def run_daily_update(*, db_path: Path = notice_store.DEFAULT_DB,
             _write_log(f"PDF PROCESSING {line.strip()}", log_path)
     for error in result.errors:
         _write_log(f"SCRAPE ERROR {error}", log_path)
-    _write_log(f"OK pages={result.pages_fetched} scraped={len(result.notices)} imported={imported['imported']} "
-               f"already_existed={imported['already_existed']} failed_pdfs={imported['failed']} "
+    failed_pdfs = imported.get("failed", 0)
+    _write_log(f"OK pages={result.pages_fetched} scraped={len(result.notices)} imported={imported.get('imported', 0)} "
+               f"already_existed={imported.get('already_existed', 0)} failed_pdfs={failed_pdfs} "
                f"classified={classified['classified']} review={classified['review']}", log_path)
-    return {"ok": not result.errors and imported["failed"] == 0, "scraped": len(result.notices), "import": imported,
+    return {"ok": not result.errors and failed_pdfs == 0, "scraped": len(result.notices), "import": imported,
             "classification": classified, "errors": result.errors}
 
 
