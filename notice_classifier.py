@@ -283,8 +283,18 @@ def load_reviewed_examples(seed_path: Path = SEED_PATH, review_path: Path = REVI
             raise ValueError(f"Seed contains colliding normalized titles: {title!r}")
         seed_by_title[key] = (title, category)
 
-    with review_path.open(encoding="utf-8-sig", newline="") as handle:
-        rows = list(csv.DictReader(handle))
+    try:
+        with review_path.open(encoding="utf-8-sig", newline="") as handle:
+            reader = csv.DictReader(handle)
+            required_columns = {"Original notice title", "Final category", "Final audience"}
+            if reader.fieldnames is None or not required_columns.issubset(reader.fieldnames):
+                raise ValueError("Review data is missing required columns.")
+            rows = list(reader)
+    except FileNotFoundError:
+        return {}
+
+    if any(None in row for row in rows):
+        raise ValueError("Review data contains a row with more fields than its header.")
     lookup: dict[str, tuple[str, tuple[str, ...]]] = {}
     for row in rows:
         title = row.get("Original notice title", "")

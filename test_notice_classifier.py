@@ -1,12 +1,40 @@
+import csv
+import tempfile
 import unittest
+from pathlib import Path
 
-from notice_classifier import CATEGORIES, FALLBACK, NoticeClassifier
+from notice_classifier import CATEGORIES, FALLBACK, NoticeClassifier, load_seed
 
 
 class DeterministicClassifierTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.classifier = NoticeClassifier()
+
+    def test_missing_review_csv_is_optional(self):
+        with tempfile.TemporaryDirectory() as directory:
+            missing_review = Path(directory) / "notice_review.csv"
+            classifier = NoticeClassifier(review_path=missing_review)
+        self.assertEqual(classifier.reviewed_examples, {})
+
+    def test_existing_review_csv_is_loaded(self):
+        seed_texts, seed_categories, _ = load_seed()
+        title, category = seed_texts[0], seed_categories[0]
+        with tempfile.TemporaryDirectory() as directory:
+            review_path = Path(directory) / "notice_review.csv"
+            with review_path.open("w", encoding="utf-8", newline="") as handle:
+                writer = csv.DictWriter(handle, fieldnames=("Original notice title", "Final category", "Final audience"))
+                writer.writeheader()
+                writer.writerow({"Original notice title": title, "Final category": category, "Final audience": "Students"})
+            classifier = NoticeClassifier(review_path=review_path)
+        self.assertEqual(classifier.reviewed_examples[title.casefold()], (category, ("Students",)))
+
+    def test_malformed_existing_review_csv_raises(self):
+        with tempfile.TemporaryDirectory() as directory:
+            review_path = Path(directory) / "notice_review.csv"
+            review_path.write_text("wrong,columns\nvalue,value\n", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "missing required columns"):
+                NoticeClassifier(review_path=review_path)
 
     def test_rules_cover_each_category(self):
         examples = {
